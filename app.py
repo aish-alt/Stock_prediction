@@ -5,9 +5,9 @@ import numpy as np
 import joblib
 from sklearn.preprocessing import MinMaxScaler
 
-st.set_page_config(page_title="AI Stock Dashboard", layout="wide")
+st.set_page_config(page_title="Stock Dashboard", layout="wide")
 
-st.title(" AI Stock Prediction Dashboard")
+st.title(" Stock Prediction Dashboard")
 
 # Sidebar
 st.sidebar.header("Settings")
